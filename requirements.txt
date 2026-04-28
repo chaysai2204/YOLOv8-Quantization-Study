@@ -1,0 +1,24 @@
+# People detection / YOLOv8 ONNX pipeline
+#
+#   pip install -r requirements.txt
+#
+# -----------------------------------------------------------------------------
+# PyTorch — install SEPARately for YOUR CUDA / CPU setup (required: code imports torch)
+#
+# Choose the command from: https://pytorch.org/get-started/locally/
+#
+# CPU-only example:
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+#
+# NVIDIA GPU example (CUDA 12.x wheels; pick the cu1xx URL that matches your setup):
+#   pip install torch --index-url https://download.pytorch.org/whl/cu124
+# -----------------------------------------------------------------------------
+#
+# ONNX Runtime — onnxruntime-gpu includes CPU inference too; use device='cpu' in main_execution.py.
+# For GPU (CUDAExecutionProvider), install matching CUDA/cuDNN — see:
+# https://onnxruntime.ai/docs/execution-providers/CUDA-Execution-Provider.html
+# -----------------------------------------------------------------------------
+numpy>=1.23.0
+opencv-contrib-python>=4.8.0
+PyYAML>=6.0
+onnxruntime-gpu>=1.16.0
